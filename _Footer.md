@@ -1,5 +1,7 @@
 <p align="center">
 PLUSE: Predictive Uptime & Lifecycle Sentry Engine
-[GitHub Repository](/) | [Latest Release (v1.0)](/releases) | [Contact Team (Email)](mailto:pluse.support@example.com)
+
+[GitHub Repository](/) | [Latest Release (v1.0)](/releases) | [Contact Team (Email)](mailto:jay7666.professional@gmail.com)
+
 <small>&copy; 2025 | All rights reserved.</small>
 </p>
