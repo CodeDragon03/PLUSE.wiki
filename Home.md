@@ -1,6 +1,5 @@
 ## Welcome to the PLUSE
 
----
 
 ## Introduction
 
@@ -8,7 +7,7 @@ The **PLUSE** (**Predictive Uptime & Lifecycle Sentry Engine**) Platform is a mi
 
 This wiki serves as the central documentation repository for all aspects of the PLUSE platform, covering architecture, development, deployment, and operational procedures.
 
----
+
 
 ## Quick Navigation
 
